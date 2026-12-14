@@ -51,4 +51,4 @@ src/
 ---
 
 ## 📹 Video Explicativo
-- **Enlace al video:** [ ]
+- **Enlace al video:** [https://drive.google.com/file/d/11pn-zkQCe1-YsWHg2WpF5Nadrjoqjg0O/view]
